@@ -2,15 +2,15 @@
 
 Scrape Rightmove with a JSON API. This repo has working Python examples for DataGuru's Rightmove scraper APIs: Rightmove Estate Agents, Rightmove UK Property Search and Rightmove Property Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0008 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Rightmove APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Rightmove Estate Agents](#rightmove-estate-agents) | Directory of estate agents and letting branches in a UK location on Rightmove. | $0.0012 | [https://dataguru.cc/apis/rightmove-agents/](https://dataguru.cc/apis/rightmove-agents/) |
-| [Rightmove UK Property Search](#rightmove-uk-property-search) | Search UK properties for sale or to rent on Rightmove. | $0.0012 | [https://dataguru.cc/apis/rightmove-search/](https://dataguru.cc/apis/rightmove-search/) |
-| [Rightmove Property Details](#rightmove-property-details) | Extract property details, price, tenure, council tax band, EPC rating, agent info, and floorplans on Rightmove. | $0.0022 | [https://dataguru.cc/apis/rightmove-property-details/](https://dataguru.cc/apis/rightmove-property-details/) |
+| [Rightmove Estate Agents](#rightmove-estate-agents) | Directory of estate agents and letting branches in a UK location on Rightmove. | $0.0008 | [https://dataguru.cc/apis/rightmove-agents/](https://dataguru.cc/apis/rightmove-agents/) |
+| [Rightmove UK Property Search](#rightmove-uk-property-search) | Search UK properties for sale or to rent on Rightmove. | $0.0008 | [https://dataguru.cc/apis/rightmove-search/](https://dataguru.cc/apis/rightmove-search/) |
+| [Rightmove Property Details](#rightmove-property-details) | Extract property details, price, tenure, council tax band, EPC rating, agent info, and floorplans on Rightmove. | $0.0008 | [https://dataguru.cc/apis/rightmove-property-details/](https://dataguru.cc/apis/rightmove-property-details/) |
 
 ## Quick start
 
@@ -45,7 +45,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Directory of estate agents and letting branches in a UK location on Rightmove.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/rightmove/agents`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/rightmove-agents/
 - Documentation: https://dataguru.cc/documentation/rightmove-agents/
@@ -140,7 +140,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search UK properties for sale or to rent on Rightmove.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/rightmove/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/rightmove-search/
 - Documentation: https://dataguru.cc/documentation/rightmove-search/
@@ -253,7 +253,7 @@ Values are type placeholders from the API's published schema, not real data.
 Extract property details, price, tenure, council tax band, EPC rating, agent info, and floorplans on Rightmove.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/rightmove/property-details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/rightmove-property-details/
 - Documentation: https://dataguru.cc/documentation/rightmove-property-details/
