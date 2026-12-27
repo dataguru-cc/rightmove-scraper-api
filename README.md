@@ -46,7 +46,7 @@ Directory of estate agents and letting branches in a UK location on Rightmove.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/rightmove/agents`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/rightmove-agents/
 - Documentation: https://dataguru.cc/documentation/rightmove-agents/
 
@@ -141,7 +141,7 @@ Search UK properties for sale or to rent on Rightmove.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/rightmove/search`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/rightmove-search/
 - Documentation: https://dataguru.cc/documentation/rightmove-search/
 
@@ -254,7 +254,7 @@ Extract property details, price, tenure, council tax band, EPC rating, agent inf
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/rightmove/property-details`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/rightmove-property-details/
 - Documentation: https://dataguru.cc/documentation/rightmove-property-details/
 
